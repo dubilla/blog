@@ -57,7 +57,7 @@ show_excerpts: true
 
 pagination:
   enabled: true
-  debug: true
+  debug: false
   per_page: 5
   sort_reverse: true
   permalink: "/page/:num.html"
@@ -70,14 +70,13 @@ pagination:
 header_pages:
  - about.html
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+exclude:
+  - AGENTS.md
+  - bin/
+  - Gemfile
+  - Gemfile.lock
+  - logs/
+  - node_modules/
+  - vendor/
+  - worker/
+  - wrangler.jsonc

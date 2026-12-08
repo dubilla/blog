@@ -179,7 +179,6 @@ DEPENDENCIES
   jekyll-sitemap (~> 1.4)
   kramdown-parser-gfm
   minima
-  rake
 
 CHECKSUMS
   addressable (2.9.0) sha256=7fdf6ac3660f7f4e867a0838be3f6cf722ace541dd97767fa42bc6cfa980c7af

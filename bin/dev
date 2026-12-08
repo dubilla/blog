@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -o pipefail
+cd "$(dirname "$0")/.."
+mkdir -p logs
+truncate -s 0 logs/dev.log && bundle exec jekyll serve "$@" 2>&1 | tee logs/dev.log
