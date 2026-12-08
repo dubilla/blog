@@ -11,7 +11,6 @@ ruby "3.3.4"
 # Happy Jekylling!
 gem "jekyll", "~> 4.3"
 gem "kramdown-parser-gfm"
-gem "rake"
 
 # This is the default theme for new Jekyll sites. You may change this to anything you like.
 gem "minima"
