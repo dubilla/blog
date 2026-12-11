@@ -4,6 +4,7 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
   "preview_urls": false,
+  "previews": {},
   "routes": [{ "pattern": "www.danubilla.com/*", "zone_name": "danubilla.com" }],
   "assets": {
     "directory": "./_site",
